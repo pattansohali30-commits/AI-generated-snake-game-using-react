@@ -1,0 +1,6 @@
+{
+  "name": "Neon Snake Audio",
+  "description": "A dark neon stylized web app combining a Music Player with a playable Snake game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
